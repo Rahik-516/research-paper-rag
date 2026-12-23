@@ -1,3 +1,4 @@
+import spaces
 import gradio as gr
 from rag_pipeline import (
     VectorStore,
